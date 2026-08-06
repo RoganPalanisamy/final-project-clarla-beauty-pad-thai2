@@ -1,0 +1,287 @@
+@media (max-width: 1180px) {
+    .desktop-navigation {
+        li:not(:last-child)::after {
+            margin: 0 14px;
+        }
+
+        a {
+            font-size: 1rem;
+        }
+    }
+
+    .artist-layout {
+        gap: 45px;
+    }
+
+    .classes-layout {
+        padding: 40px;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 950px) {
+    .header-content {
+        display: flex;
+        min-height: 75px;
+        justify-content: space-between;
+    }
+
+    .desktop-navigation {
+        display: none;
+    }
+
+    .header-logo {
+        width: 52px;
+    }
+
+    .menu-button {
+        display: flex;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .mobile-navigation {
+        position: fixed;
+        z-index: 1001;
+        top: 75px;
+        right: 0;
+        display: block;
+        width: min(82vw, 360px);
+        height: calc(100vh - 75px);
+        padding: 40px 30px;
+        background-color: $background;
+        box-shadow: -10px 20px 40px rgba($dark, 0.15);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateX(100%);
+        transition:
+            transform $transition,
+            opacity $transition;
+
+        &.is-open {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateX(0);
+        }
+
+        li {
+            border-bottom: 1px solid rgba($secondary, 0.2);
+        }
+
+        a {
+            display: block;
+            padding: 16px 5px;
+            color: $secondary;
+            font-family: $heading-font;
+            font-size: 1.4rem;
+        }
+    }
+
+    .hero {
+        min-height: 720px;
+    }
+
+    .artist-layout,
+    .classes-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-content {
+        text-align: center;
+
+        .section-symbol {
+            margin-inline: auto;
+        }
+
+        > p {
+            margin-inline: auto;
+        }
+    }
+
+    .artist-actions {
+        justify-content: center;
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+
+    .service-gallery {
+        min-height: auto;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-card {
+        transform: none;
+
+        img,
+        &--wedding img {
+            height: 420px;
+        }
+
+        span,
+        &--party span,
+        &--wedding span {
+            right: auto;
+            bottom: 15px;
+            left: 15px;
+            font-size: 3.2rem;
+        }
+    }
+
+    .classes-image-wrapper {
+        width: min(100%, 600px);
+        margin-inline: auto;
+    }
+
+    .classes-image-wrapper > img {
+        min-height: 500px;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        min-height: 650px;
+        background-position: 58% center;
+    }
+
+    .hero-content h1 {
+        font-size: 5rem;
+    }
+
+    .artist-section,
+    .services-preview,
+    .classes-preview,
+    .beauty-tips-preview,
+    .contact-section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .artist-actions {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-row {
+        grid-template-columns: repeat(2, 1fr);
+
+        img {
+            height: 330px;
+        }
+    }
+
+    .service-gallery {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .service-card {
+        width: min(90%, 430px);
+        margin-inline: auto;
+
+        img,
+        &--wedding img {
+            height: 500px;
+        }
+    }
+
+    .classes-layout {
+        padding: 35px 20px;
+    }
+
+    .class-option {
+        padding: 20px 10px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-card {
+        width: min(100%, 470px);
+        margin-inline: auto;
+    }
+
+    .booking-form {
+        padding: 40px 24px;
+    }
+
+    .event-options,
+    .two-column-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .two-column-fields {
+        gap: 0;
+    }
+
+    .footer-navigation {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 450px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        min-height: 580px;
+    }
+
+    .hero-content h1 {
+        font-size: 4.3rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .artist-content h2 {
+        font-size: 2.6rem;
+    }
+
+    .work-preview-content h2,
+    .section-heading h2,
+    .classes-content > h2 {
+        font-size: 3rem;
+    }
+
+    .gallery-row {
+        grid-template-columns: 1fr;
+
+        img {
+            height: 420px;
+        }
+    }
+
+    .testimonial-navigation {
+        gap: 30px;
+    }
+
+    .service-card {
+        img,
+        &--wedding img {
+            height: 430px;
+        }
+    }
+
+    .booking-tabs {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-tab {
+        font-size: 1.6rem;
+    }
+
+    .footer-navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+}
