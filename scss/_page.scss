@@ -1,0 +1,41 @@
+.page-hero {
+    padding: 60px 0 55px;
+    text-align: center;
+}
+
+.page-hero .section-heading {
+    margin-bottom: 0;
+}
+
+.page-hero h1 {
+    color: $secondary;
+    font-size: clamp(3rem, 6vw, 5.8rem);
+    line-height: 1.15;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.page-hero p {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.page-hero .outline-button {
+    margin-top: 30px;
+}
+
+.page-band {
+    padding: 85px 0 105px;
+    background-color: $primary-light;
+}
+
+.center-button {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.meta-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
