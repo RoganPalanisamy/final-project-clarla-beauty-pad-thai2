@@ -1,0 +1,396 @@
+.contact-methods {
+    display: flex;
+    margin: 40px 0 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 45px;
+}
+
+.contact-methods a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: $secondary;
+
+    &:hover {
+        color: $dark;
+    }
+
+    img {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+.call-time > legend {
+    display: block;
+    margin-bottom: 15px;
+    font-family: $heading-font;
+    font-size: 1.6rem;
+}
+
+.call-time {
+    border: 0;
+}
+
+.call-time label {
+    display: flex;
+    margin-bottom: 14px;
+    align-items: center;
+    gap: 10px;
+
+    input {
+        width: 20px;
+        height: 20px;
+        accent-color: $primary;
+    }
+}
+
+.contact-page .booking-form {
+    width: min(100%, 760px);
+}
+
+.flow {
+    display: none;
+
+    &.active {
+        display: block;
+    }
+}
+
+.form-step {
+    display: none;
+
+    &.active {
+        display: block;
+    }
+}
+
+.field-hint {
+    margin-top: -4px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.contact-textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 12px 15px;
+    border: 1px solid rgba($secondary, 0.5);
+    background-color: rgba($white, 0.85);
+    outline: none;
+    resize: vertical;
+
+    &:focus {
+        border-color: $secondary;
+        box-shadow: 0 0 0 2px rgba($primary, 0.2);
+    }
+}
+
+.back-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+    border: 0;
+    background: transparent;
+    color: $secondary;
+    font-size: 1.1rem;
+
+    &:hover {
+        color: $dark;
+    }
+}
+
+.bridal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.check-option {
+    position: relative;
+    display: flex;
+    height: 52px;
+    padding: 0 16px;
+    border: 1px solid $primary;
+    background-color: rgba($white, 0.85);
+    align-items: center;
+    cursor: pointer;
+
+    input {
+        position: absolute;
+        opacity: 0;
+    }
+
+    &::after {
+        display: grid;
+        width: 25px;
+        height: 25px;
+        margin-left: auto;
+        border: 1px solid rgba($secondary, 0.5);
+        border-radius: 50%;
+        content: "";
+        place-items: center;
+    }
+
+    &:has(input:checked)::after {
+        border-color: $primary;
+        background-color: $primary;
+        color: $white;
+        content: "\2713";
+    }
+}
+
+.search-field {
+    position: relative;
+
+    input {
+        padding-right: 45px;
+    }
+
+    .meta-icon {
+        position: absolute;
+        top: 50%;
+        right: 15px;
+        color: $secondary;
+        transform: translateY(-50%);
+    }
+}
+
+.premium-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 30px;
+}
+
+.premium-grid label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+
+    input {
+        width: 20px;
+        height: 20px;
+        margin-top: 2px;
+        flex-shrink: 0;
+        accent-color: $primary;
+    }
+}
+
+.attendee-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.attendee-row {
+    display: flex;
+    padding: 14px 18px;
+    background-color: rgba($white, 0.6);
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.attendee-name {
+    min-width: 100px;
+    font-family: $heading-font;
+    font-size: 1.2rem;
+}
+
+.counter {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 6px 12px;
+    background-color: rgba($primary-light, 0.8);
+
+    button {
+        border: 0;
+        background: transparent;
+        color: $secondary;
+        font-size: 1.2rem;
+        line-height: 1;
+    }
+}
+
+.counter-value {
+    min-width: 16px;
+    text-align: center;
+}
+
+.attendee-checks {
+    display: flex;
+    margin-left: auto;
+    gap: 22px;
+
+    label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+    }
+
+    input {
+        width: 18px;
+        height: 18px;
+        accent-color: $primary;
+    }
+}
+
+.confirm-step {
+    padding: 10px 0;
+}
+
+.confirm-title {
+    margin-bottom: 18px;
+    color: $secondary;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+}
+
+.confirm-note {
+    margin-bottom: 20px;
+}
+
+.edit-details {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 35px;
+    border: 0;
+    background: transparent;
+    color: $secondary;
+    font-family: $heading-font;
+    font-size: 1.2rem;
+
+    &:hover {
+        color: $dark;
+    }
+}
+
+.estimate-card {
+    padding: 30px;
+    border: 1px solid rgba($secondary, 0.4);
+}
+
+.estimate-image {
+    width: 100%;
+    height: 230px;
+    margin-bottom: 26px;
+    object-fit: cover;
+}
+
+.estimate-label {
+    margin-bottom: 6px;
+}
+
+.estimate-price {
+    margin-bottom: 30px;
+    color: $secondary;
+    font-family: $heading-font;
+    font-size: 2.4rem;
+}
+
+.estimate-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.estimate-columns h3 {
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+.estimate-columns h3 + h3 {
+    margin-top: 26px;
+}
+
+.dash-list li {
+    margin-bottom: 6px;
+
+    &::before {
+        margin-right: 6px;
+        content: "-";
+    }
+}
+
+.estimate-foot {
+    display: flex;
+    margin-top: 35px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.estimate-logo {
+    width: 70px;
+}
+
+.estimate-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: $secondary;
+    }
+
+    img {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+.estimate-share {
+    margin-left: auto;
+    min-width: 130px;
+    min-height: 48px;
+}
+
+.confirm-image {
+    width: 100%;
+    height: 360px;
+    margin-bottom: 25px;
+    object-fit: cover;
+}
+
+.confirm-signoff {
+    margin-bottom: 22px;
+    font-size: 1.8rem;
+}
+
+.confirm-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: $secondary;
+    }
+
+    img {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+@media (max-width: 620px) {
+    .premium-grid,
+    .estimate-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .attendee-checks {
+        margin-left: 0;
+    }
+}

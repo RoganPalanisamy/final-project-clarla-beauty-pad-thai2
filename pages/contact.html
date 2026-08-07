@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Carla Beauty to book a consultation for services or academy classes.">
+    <title>Contact | Carla Beauty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="contact-page">
+
+    <header class="site-header">
+        <div class="container header-content">
+            <nav class="desktop-navigation desktop-navigation--left" aria-label="Primary navigation left">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="my-work.html">My Work</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="classes.html">Classes</a></li>
+                </ul>
+            </nav>
+
+            <a href="../index.html" class="header-logo" aria-label="Carla Beauty home">
+                <img src="../images/logo/logo.svg" alt="Carla Beauty logo">
+            </a>
+
+            <nav class="desktop-navigation desktop-navigation--right" aria-label="Primary navigation right">
+                <ul>
+                    <li><a href="beauty-tips.html">Beauty Tips</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                    <li>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram-link" aria-label="Visit Carla Beauty on Instagram">
+                            <img src="../images/icons/iconoir_instagram.svg" alt="">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation">
+                <img src="../images/icons/hamburger.svg" alt="">
+            </button>
+
+            <nav class="mobile-navigation" id="mobile-navigation" aria-label="Mobile navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="my-work.html">My Work</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="classes.html">Classes</a></li>
+                    <li><a href="beauty-tips.html">Beauty Tips</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container section-heading">
+                <h1>Contact</h1>
+                <div class="short-line"></div>
+                <p>Get a quote and book a free consultation for your special day or our academy services</p>
+            </div>
+
+            <div class="container contact-methods">
+                <a href="tel:+10000000000">
+                    <img src="../images/icons/ph_phone.svg" alt="">
+                    +1 0000000000
+                </a>
+                <a href="https://wa.me/10000000000" target="_blank" rel="noopener noreferrer">
+                    <img src="../images/icons/ic_baseline-whatsapp.svg" alt="">
+                    +1 0000000000
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="../images/icons/iconoir_instagram.svg" alt="">
+                    carlabeatrizs_
+                </a>
+            </div>
+        </section>
+
+        <section class="page-band">
+            <div class="container">
+                <form class="booking-form" id="contact-form" novalidate>
+                    <div class="booking-tabs">
+                        <button class="booking-tab active" type="button" data-tab="services">Services</button>
+                        <button class="booking-tab" type="button" data-tab="classes">Classes</button>
+                    </div>
+
+                    <div class="flow flow-services active">
+                        <div class="form-step active" data-step="s1">
+                            <div class="form-group">
+                                <h3>Event Type</h3>
+                                <div class="event-options">
+                                    <label class="select-option active">
+                                        <input type="radio" name="eventType" value="Wedding" checked>
+                                        <span>Wedding</span>
+                                    </label>
+                                    <label class="select-option">
+                                        <input type="radio" name="eventType" value="Party">
+                                        <span>Party</span>
+                                    </label>
+                                    <label class="select-option">
+                                        <input type="radio" name="eventType" value="Photoshoot">
+                                        <span>Photoshoot</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="two-column-fields">
+                                <div class="form-group">
+                                    <label for="event-date">Event Date</label>
+                                    <input type="date" id="event-date" name="eventDate">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="date-undecided">
+                                        <span>Not decided</span>
+                                    </label>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="event-time">Event Time</label>
+                                    <select id="event-time" name="eventTime">
+                                        <option value="Full day">Full day</option>
+                                        <option value="Morning">Morning</option>
+                                        <option value="Afternoon">Afternoon</option>
+                                        <option value="Evening">Evening</option>
+                                    </select>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="time-undecided">
+                                        <span>Not decided</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-name">Name</label>
+                                <input type="text" id="client-name" name="clientName" placeholder="Your name" autocomplete="name" required>
+                                <small class="form-error" id="name-error"></small>
+                            </div>
+
+                            <fieldset class="form-group contact-method">
+                                <legend>Contact</legend>
+                                <label>
+                                    <input type="radio" name="contactMethod" value="Call" checked>
+                                    <span>Call</span>
+                                </label>
+                                <div class="phone-input">
+                                    <select name="countryCode" aria-label="Country code">
+                                        <option value="+1">+1</option>
+                                        <option value="+91">+91</option>
+                                        <option value="+44">+44</option>
+                                    </select>
+                                    <input type="tel" id="phone-number" name="phoneNumber" placeholder="Your mobile number" autocomplete="tel" required>
+                                </div>
+                                <label>
+                                    <input type="radio" name="contactMethod" value="WhatsApp">
+                                    <span>WhatsApp</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="contactMethod" value="SMS">
+                                    <span>SMS</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="contactMethod" value="Email">
+                                    <span>Email</span>
+                                </label>
+                                <small class="form-error" id="phone-error"></small>
+                            </fieldset>
+
+                            <fieldset class="form-group call-time">
+                                <legend>When do you want us to call?</legend>
+                                <label>
+                                    <input type="radio" name="callTime" value="I don't mind" checked>
+                                    <span>I don't mind</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="callTime" value="Morning">
+                                    <span>Morning</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="callTime" value="Afternoon">
+                                    <span>Afternoon</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="callTime" value="Evening">
+                                    <span>Evening</span>
+                                </label>
+                            </fieldset>
+
+                            <button type="button" class="outline-button form-submit" id="services-next">Next</button>
+                        </div>
+
+                        <div class="form-step" data-step="s2">
+                            <button type="button" class="back-step" id="services-back">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg>
+                                Back
+                            </button>
+
+                            <div class="form-group">
+                                <h3>Bridal Service</h3>
+                                <div class="bridal-grid">
+                                    <label class="check-option">
+                                        <input type="checkbox" name="bridalService" value="Makeup" checked>
+                                        <span>Makeup</span>
+                                    </label>
+                                    <label class="check-option">
+                                        <input type="checkbox" name="bridalService" value="Hairstyle" checked>
+                                        <span>Hairstyle</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="event-location">Event Location</label>
+                                <div class="search-field">
+                                    <input type="text" id="event-location" name="eventLocation" placeholder="Search address">
+                                    <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                                </div>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="location-undecided">
+                                    <span>Not decided</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <h3>Premium service</h3>
+                                <div class="premium-grid">
+                                    <label><input type="checkbox" name="premium" value="Deep skin cleansing"><span>Deep skin cleansing</span></label>
+                                    <label><input type="checkbox" name="premium" value="Bleach body hair"><span>Bleach body hair</span></label>
+                                    <label><input type="checkbox" name="premium" value="Hydromassage"><span>Hydromassage</span></label>
+                                    <label><input type="checkbox" name="premium" value="Hair Moisture"><span>Hair Moisture</span></label>
+                                    <label><input type="checkbox" name="premium" value="Waxing"><span>Waxing</span></label>
+                                    <label><input type="checkbox" name="premium" value="Foot and hand SPA"><span>Foot and hand SPA</span></label>
+                                    <label><input type="checkbox" name="premium" value="Relaxing massage"><span>Relaxing massage</span></label>
+                                    <label><input type="checkbox" name="premium" value="Gommage"><span>Gommage (body exfoliation and hydration)</span></label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <h3>Anyone else need service?</h3>
+                                <div class="attendee-list">
+                                    <div class="attendee-row">
+                                        <span class="attendee-name">Groom</span>
+                                        <div class="counter" data-counter>
+                                            <button type="button" class="counter-down" aria-label="Decrease">&minus;</button>
+                                            <span class="counter-value">0</span>
+                                            <button type="button" class="counter-up" aria-label="Increase">+</button>
+                                        </div>
+                                        <div class="attendee-checks">
+                                            <label><input type="checkbox" checked><span>Makeup</span></label>
+                                        </div>
+                                    </div>
+                                    <div class="attendee-row">
+                                        <span class="attendee-name">Bridesmaid</span>
+                                        <div class="counter" data-counter>
+                                            <button type="button" class="counter-down" aria-label="Decrease">&minus;</button>
+                                            <span class="counter-value">0</span>
+                                            <button type="button" class="counter-up" aria-label="Increase">+</button>
+                                        </div>
+                                        <div class="attendee-checks">
+                                            <label><input type="checkbox" checked><span>Hairstyle</span></label>
+                                            <label><input type="checkbox" checked><span>Makeup</span></label>
+                                        </div>
+                                    </div>
+                                    <div class="attendee-row">
+                                        <span class="attendee-name">Flower girl</span>
+                                        <div class="counter" data-counter>
+                                            <button type="button" class="counter-down" aria-label="Decrease">&minus;</button>
+                                            <span class="counter-value">0</span>
+                                            <button type="button" class="counter-up" aria-label="Increase">+</button>
+                                        </div>
+                                        <div class="attendee-checks">
+                                            <label><input type="checkbox" checked><span>Hairstyle</span></label>
+                                            <label><input type="checkbox" checked><span>Makeup</span></label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <h3>Anything you want us to know?</h3>
+                                <textarea class="contact-textarea" name="serviceMessage" placeholder="Your message"></textarea>
+                            </div>
+
+                            <button type="submit" class="outline-button form-submit">Submit</button>
+                        </div>
+
+                        <div class="form-step confirm-step" data-step="s3">
+                            <h2 class="confirm-title">Thanks Janny,<br>we will contact you soon!</h2>
+                            <p class="confirm-note">We will call +1-123-4567-890 to confirm the appointment details with you.</p>
+                            <button type="button" class="edit-details" id="services-edit">
+                                Edit Details
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l6 6-6 6"/></svg>
+                            </button>
+
+                            <div class="estimate-card">
+                                <img class="estimate-image" src="../images/contact/flatlay.png" alt="Carla Beauty products">
+                                <p class="estimate-label">Your estimated price will be:</p>
+                                <p class="estimate-price">CAD 1,000 - 1,200</p>
+
+                                <div class="estimate-columns">
+                                    <div>
+                                        <h3>Basic services</h3>
+                                        <ul class="dash-list">
+                                            <li>Exclusive room</li>
+                                            <li>Hairstyle</li>
+                                            <li>Hairstyle trial</li>
+                                            <li>Makeup</li>
+                                            <li>Makeup trial</li>
+                                            <li>Manicure</li>
+                                            <li>Pedicure</li>
+                                            <li>Eyebrow design.</li>
+                                            <li>Coffee or tea with cake</li>
+                                            <li>Bathtub</li>
+                                            <li>Help with getting dressed</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h3>Premium services</h3>
+                                        <ul class="dash-list">
+                                            <li>Deep skin cleansing</li>
+                                            <li>Waxing</li>
+                                        </ul>
+                                        <h3>Additional attendees</h3>
+                                        <ul class="dash-list">
+                                            <li>Groom (makeup + hairstyle)</li>
+                                            <li>Bridesmaid * 2 (hairstyle)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="estimate-foot">
+                                    <img class="estimate-logo" src="../images/logo/logo.svg" alt="Carla Beauty">
+                                    <div class="estimate-contacts">
+                                        <a href="https://wa.me/10000000000" target="_blank" rel="noopener noreferrer">
+                                            <img src="../images/icons/ic_baseline-whatsapp.svg" alt="">
+                                            +1 0000000000
+                                        </a>
+                                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                            <img src="../images/icons/iconoir_instagram.svg" alt="">
+                                            carlabeatrizs_
+                                        </a>
+                                    </div>
+                                    <button type="button" class="outline-button estimate-share">Share</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flow flow-classes">
+                        <div class="form-step active" data-step="c1">
+                            <div class="form-group">
+                                <h3>Class</h3>
+                                <div class="event-options">
+                                    <label class="select-option active">
+                                        <input type="radio" name="classType" value="1-on-1 Master Subscription" checked>
+                                        <span>1-on-1 Master Subscription</span>
+                                    </label>
+                                    <label class="select-option">
+                                        <input type="radio" name="classType" value="1-day Makeup workshop">
+                                        <span>1-day Makeup workshop</span>
+                                    </label>
+                                    <label class="select-option">
+                                        <input type="radio" name="classType" value="Self-Makeup beginner class">
+                                        <span>Self-Makeup beginner class</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="class-date">Class Date</label>
+                                <p class="field-hint">When you would like to take your class?</p>
+                                <input type="date" id="class-date" name="classDate">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="class-date-undecided">
+                                    <span>Doesn't matter</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="class-question">Any questions?</label>
+                                <textarea class="contact-textarea" id="class-question" name="classQuestion" placeholder="Your message"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-name-2">Name</label>
+                                <input type="text" id="client-name-2" name="classClientName" placeholder="Your name" autocomplete="name" required>
+                                <small class="form-error" id="name-error-2"></small>
+                            </div>
+
+                            <fieldset class="form-group contact-method">
+                                <legend>Contact</legend>
+                                <label>
+                                    <input type="radio" name="classContactMethod" value="Call" checked>
+                                    <span>Call</span>
+                                </label>
+                                <div class="phone-input">
+                                    <select name="classCountryCode" aria-label="Country code">
+                                        <option value="+1">+1</option>
+                                        <option value="+91">+91</option>
+                                        <option value="+44">+44</option>
+                                    </select>
+                                    <input type="tel" id="phone-number-2" name="classPhoneNumber" placeholder="Your mobile number" autocomplete="tel" required>
+                                </div>
+                                <label>
+                                    <input type="radio" name="classContactMethod" value="WhatsApp">
+                                    <span>WhatsApp</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="classContactMethod" value="SMS">
+                                    <span>SMS</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="classContactMethod" value="Email">
+                                    <span>Email</span>
+                                </label>
+                                <small class="form-error" id="phone-error-2"></small>
+                            </fieldset>
+
+                            <button type="submit" class="outline-button form-submit">Next</button>
+                        </div>
+
+                        <div class="form-step confirm-step" data-step="c2">
+                            <h2 class="confirm-title">Thanks Janny,<br>we will contact you soon!</h2>
+                            <p class="confirm-note">We will call +1-0000000000 to get back to your enquiry</p>
+                            <img class="confirm-image" src="../images/contact/flatlay.png" alt="Carla Beauty products">
+                            <h3 class="confirm-signoff">Talk soon Janny :)</h3>
+                            <div class="confirm-contacts">
+                                <a href="tel:+10000000000">
+                                    <img src="../images/icons/ph_phone.svg" alt="">
+                                    +1 0000000000
+                                </a>
+                                <a href="https://wa.me/10000000000" target="_blank" rel="noopener noreferrer">
+                                    <img src="../images/icons/ic_baseline-whatsapp.svg" alt="">
+                                    +1 0000000000
+                                </a>
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                    <img src="../images/icons/iconoir_instagram.svg" alt="">
+                                    carlabeatrizs_
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <img src="../images/logo/logo.svg" alt="Carla Beauty" class="footer-logo">
+            <p>Expert Makeup and Hairstyle Studio</p>
+
+            <div class="footer-socials">
+                <a href="tel:+16040000000" aria-label="Call Carla Beauty">
+                    <img src="../images/icons/ph_phone.svg" alt="">
+                </a>
+                <a href="https://wa.me/16040000000" aria-label="Message Carla Beauty on WhatsApp">
+                    <img src="../images/icons/ic_baseline-whatsapp.svg" alt="">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram">
+                    <img src="../images/icons/iconoir_instagram.svg" alt="">
+                </a>
+            </div>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="../index.html">Home</a>
+                <a href="my-work.html">My Work</a>
+                <a href="services.html">Services</a>
+                <a href="classes.html">Classes</a>
+                <a href="beauty-tips.html">Beauty Tips</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <p class="copyright">Copyright 2024, Carla Beauty</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/pages.js"></script>
+</body>
+</html>
